@@ -6,7 +6,7 @@ const users = [
     job: "Frontend dasturchi",
     age: 24,
     address: "Toshkent, Chilonzor",
-    image: "https://randomuser.me/api/portraits/men/32.jpg",
+    image: "https://i.pravatar.cc/300?img=12",
     role: "Admin",
   },
   {
@@ -16,7 +16,7 @@ const users = [
     job: "UI/UX dizayner",
     age: 22,
     address: "Samarqand, Registon ko'chasi",
-    image: "https://randomuser.me/api/portraits/women/44.jpg",
+    image: "https://i.pravatar.cc/300?img=47",
     role: "Moderator",
   },
   {
@@ -26,7 +26,7 @@ const users = [
     job: "Backend dasturchi",
     age: 27,
     address: "Farg'ona, Mustaqillik ko'chasi",
-    image: "https://randomuser.me/api/portraits/men/41.jpg",
+    image: "https://i.pravatar.cc/300?img=13",
     role: "User",
   },
   {
@@ -36,7 +36,7 @@ const users = [
     job: "Loyiha menejeri",
     age: 29,
     address: "Andijon, Bobur shoh ko'chasi",
-    image: "https://randomuser.me/api/portraits/women/68.jpg",
+    image: "https://i.pravatar.cc/300?img=45",
     role: "Admin",
   },
   {
@@ -46,7 +46,7 @@ const users = [
     job: "Mobil dasturchi",
     age: 25,
     address: "Namangan, Davlatobod",
-    image: "https://randomuser.me/api/portraits/men/75.jpg",
+    image: "https://i.pravatar.cc/300?img=33",
     role: "User",
   },
   {
@@ -56,7 +56,7 @@ const users = [
     job: "QA muhandis",
     age: 23,
     address: "Buxoro, Navoiy shoh ko'chasi",
-    image: "https://randomuser.me/api/portraits/women/12.jpg",
+    image: "https://i.pravatar.cc/300?img=49",
     role: "Moderator",
   },
   {
@@ -66,7 +66,7 @@ const users = [
     job: "DevOps muhandis",
     age: 31,
     address: "Toshkent, Yunusobod",
-    image: "https://randomuser.me/api/portraits/men/22.jpg",
+    image: "https://i.pravatar.cc/300?img=59",
     role: "User",
   },
   {
@@ -76,7 +76,7 @@ const users = [
     job: "Data analitik",
     age: 26,
     address: "Qo'qon, Turkiston ko'chasi",
-    image: "https://randomuser.me/api/portraits/women/90.jpg",
+    image: "https://i.pravatar.cc/300?img=44",
     role: "User",
   },
 ];
